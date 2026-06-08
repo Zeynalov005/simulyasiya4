@@ -1,0 +1,528 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Cff\\source\\repos\\Bilet2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1C9BF0E4-1DA2-4B92-BEA8-57AD5399FECB}|Bilet2\\Bilet2.csproj|c:\\users\\cff\\source\\repos\\bilet2\\bilet2\\areas\\admin\\controllers\\slidecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C9BF0E4-1DA2-4B92-BEA8-57AD5399FECB}|Bilet2\\Bilet2.csproj|solutionrelative:bilet2\\areas\\admin\\controllers\\slidecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C9BF0E4-1DA2-4B92-BEA8-57AD5399FECB}|Bilet2\\Bilet2.csproj|c:\\users\\cff\\source\\repos\\bilet2\\bilet2\\viewmodels\\updatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C9BF0E4-1DA2-4B92-BEA8-57AD5399FECB}|Bilet2\\Bilet2.csproj|solutionrelative:bilet2\\viewmodels\\updatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C9BF0E4-1DA2-4B92-BEA8-57AD5399FECB}|Bilet2\\Bilet2.csproj|c:\\users\\cff\\source\\repos\\bilet2\\bilet2\\areas\\admin\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C9BF0E4-1DA2-4B92-BEA8-57AD5399FECB}|Bilet2\\Bilet2.csproj|solutionrelative:bilet2\\areas\\admin\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C9BF0E4-1DA2-4B92-BEA8-57AD5399FECB}|Bilet2\\Bilet2.csproj|c:\\users\\cff\\source\\repos\\bilet2\\bilet2\\utilities\\extentions\\filevalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C9BF0E4-1DA2-4B92-BEA8-57AD5399FECB}|Bilet2\\Bilet2.csproj|solutionrelative:bilet2\\utilities\\extentions\\filevalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C9BF0E4-1DA2-4B92-BEA8-57AD5399FECB}|Bilet2\\Bilet2.csproj|c:\\users\\cff\\source\\repos\\bilet2\\bilet2\\wwwroot\\assets\\images\\002ebfc4-543a-4e63-a097-c6d46b744386monarch-butterfly-grass.avif||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{1C9BF0E4-1DA2-4B92-BEA8-57AD5399FECB}|Bilet2\\Bilet2.csproj|solutionrelative:bilet2\\wwwroot\\assets\\images\\002ebfc4-543a-4e63-a097-c6d46b744386monarch-butterfly-grass.avif||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C9BF0E4-1DA2-4B92-BEA8-57AD5399FECB}|Bilet2\\Bilet2.csproj|c:\\users\\cff\\source\\repos\\bilet2\\bilet2\\wwwroot\\assets\\images\\43cb3e9b-5449-46b2-bae6-fcb537a46d49monarch-butterfly-grass.avif||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{1C9BF0E4-1DA2-4B92-BEA8-57AD5399FECB}|Bilet2\\Bilet2.csproj|solutionrelative:bilet2\\wwwroot\\assets\\images\\43cb3e9b-5449-46b2-bae6-fcb537a46d49monarch-butterfly-grass.avif||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C9BF0E4-1DA2-4B92-BEA8-57AD5399FECB}|Bilet2\\Bilet2.csproj|c:\\users\\cff\\source\\repos\\bilet2\\bilet2\\wwwroot\\assets\\images\\banner-bg.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{1C9BF0E4-1DA2-4B92-BEA8-57AD5399FECB}|Bilet2\\Bilet2.csproj|solutionrelative:bilet2\\wwwroot\\assets\\images\\banner-bg.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C9BF0E4-1DA2-4B92-BEA8-57AD5399FECB}|Bilet2\\Bilet2.csproj|c:\\users\\cff\\source\\repos\\bilet2\\bilet2\\wwwroot\\assets\\images\\c402bf7e-4b08-43e9-8113-94413a3b9018monarch-butterfly-grass.avif||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{1C9BF0E4-1DA2-4B92-BEA8-57AD5399FECB}|Bilet2\\Bilet2.csproj|solutionrelative:bilet2\\wwwroot\\assets\\images\\c402bf7e-4b08-43e9-8113-94413a3b9018monarch-butterfly-grass.avif||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C9BF0E4-1DA2-4B92-BEA8-57AD5399FECB}|Bilet2\\Bilet2.csproj|c:\\users\\cff\\source\\repos\\bilet2\\bilet2\\areas\\admin\\views\\slide\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1C9BF0E4-1DA2-4B92-BEA8-57AD5399FECB}|Bilet2\\Bilet2.csproj|solutionrelative:bilet2\\areas\\admin\\views\\slide\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C9BF0E4-1DA2-4B92-BEA8-57AD5399FECB}|Bilet2\\Bilet2.csproj|c:\\users\\cff\\source\\repos\\bilet2\\bilet2\\areas\\admin\\views\\slide\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1C9BF0E4-1DA2-4B92-BEA8-57AD5399FECB}|Bilet2\\Bilet2.csproj|solutionrelative:bilet2\\areas\\admin\\views\\slide\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C9BF0E4-1DA2-4B92-BEA8-57AD5399FECB}|Bilet2\\Bilet2.csproj|c:\\users\\cff\\source\\repos\\bilet2\\bilet2\\areas\\admin\\views\\slide\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1C9BF0E4-1DA2-4B92-BEA8-57AD5399FECB}|Bilet2\\Bilet2.csproj|solutionrelative:bilet2\\areas\\admin\\views\\slide\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C9BF0E4-1DA2-4B92-BEA8-57AD5399FECB}|Bilet2\\Bilet2.csproj|c:\\users\\cff\\source\\repos\\bilet2\\bilet2\\areas\\admin\\views\\slide\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1C9BF0E4-1DA2-4B92-BEA8-57AD5399FECB}|Bilet2\\Bilet2.csproj|solutionrelative:bilet2\\areas\\admin\\views\\slide\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C9BF0E4-1DA2-4B92-BEA8-57AD5399FECB}|Bilet2\\Bilet2.csproj|c:\\users\\cff\\source\\repos\\bilet2\\bilet2\\areas\\admin\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1C9BF0E4-1DA2-4B92-BEA8-57AD5399FECB}|Bilet2\\Bilet2.csproj|solutionrelative:bilet2\\areas\\admin\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C9BF0E4-1DA2-4B92-BEA8-57AD5399FECB}|Bilet2\\Bilet2.csproj|c:\\users\\cff\\source\\repos\\bilet2\\bilet2\\areas\\admin\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1C9BF0E4-1DA2-4B92-BEA8-57AD5399FECB}|Bilet2\\Bilet2.csproj|solutionrelative:bilet2\\areas\\admin\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C9BF0E4-1DA2-4B92-BEA8-57AD5399FECB}|Bilet2\\Bilet2.csproj|c:\\users\\cff\\source\\repos\\bilet2\\bilet2\\areas\\admin\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1C9BF0E4-1DA2-4B92-BEA8-57AD5399FECB}|Bilet2\\Bilet2.csproj|solutionrelative:bilet2\\areas\\admin\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C9BF0E4-1DA2-4B92-BEA8-57AD5399FECB}|Bilet2\\Bilet2.csproj|c:\\users\\cff\\source\\repos\\bilet2\\bilet2\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1C9BF0E4-1DA2-4B92-BEA8-57AD5399FECB}|Bilet2\\Bilet2.csproj|solutionrelative:bilet2\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C9BF0E4-1DA2-4B92-BEA8-57AD5399FECB}|Bilet2\\Bilet2.csproj|c:\\users\\cff\\source\\repos\\bilet2\\bilet2\\viewmodels\\createvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C9BF0E4-1DA2-4B92-BEA8-57AD5399FECB}|Bilet2\\Bilet2.csproj|solutionrelative:bilet2\\viewmodels\\createvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C9BF0E4-1DA2-4B92-BEA8-57AD5399FECB}|Bilet2\\Bilet2.csproj|c:\\users\\cff\\source\\repos\\bilet2\\bilet2\\models\\slide.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C9BF0E4-1DA2-4B92-BEA8-57AD5399FECB}|Bilet2\\Bilet2.csproj|solutionrelative:bilet2\\models\\slide.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C9BF0E4-1DA2-4B92-BEA8-57AD5399FECB}|Bilet2\\Bilet2.csproj|c:\\users\\cff\\source\\repos\\bilet2\\bilet2\\bilet2.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{1C9BF0E4-1DA2-4B92-BEA8-57AD5399FECB}|Bilet2\\Bilet2.csproj|solutionrelative:bilet2\\bilet2.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C9BF0E4-1DA2-4B92-BEA8-57AD5399FECB}|Bilet2\\Bilet2.csproj|c:\\users\\cff\\source\\repos\\bilet2\\bilet2\\models\\baseentity\\base.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C9BF0E4-1DA2-4B92-BEA8-57AD5399FECB}|Bilet2\\Bilet2.csproj|solutionrelative:bilet2\\models\\baseentity\\base.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C9BF0E4-1DA2-4B92-BEA8-57AD5399FECB}|Bilet2\\Bilet2.csproj|c:\\users\\cff\\source\\repos\\bilet2\\bilet2\\utilities\\enums\\filesize.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C9BF0E4-1DA2-4B92-BEA8-57AD5399FECB}|Bilet2\\Bilet2.csproj|solutionrelative:bilet2\\utilities\\enums\\filesize.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C9BF0E4-1DA2-4B92-BEA8-57AD5399FECB}|Bilet2\\Bilet2.csproj|c:\\users\\cff\\source\\repos\\bilet2\\bilet2\\areas\\admin\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1C9BF0E4-1DA2-4B92-BEA8-57AD5399FECB}|Bilet2\\Bilet2.csproj|solutionrelative:bilet2\\areas\\admin\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C9BF0E4-1DA2-4B92-BEA8-57AD5399FECB}|Bilet2\\Bilet2.csproj|c:\\users\\cff\\source\\repos\\bilet2\\bilet2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C9BF0E4-1DA2-4B92-BEA8-57AD5399FECB}|Bilet2\\Bilet2.csproj|solutionrelative:bilet2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C9BF0E4-1DA2-4B92-BEA8-57AD5399FECB}|Bilet2\\Bilet2.csproj|c:\\users\\cff\\source\\repos\\bilet2\\bilet2\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C9BF0E4-1DA2-4B92-BEA8-57AD5399FECB}|Bilet2\\Bilet2.csproj|solutionrelative:bilet2\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C9BF0E4-1DA2-4B92-BEA8-57AD5399FECB}|Bilet2\\Bilet2.csproj|c:\\users\\cff\\source\\repos\\bilet2\\bilet2\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{1C9BF0E4-1DA2-4B92-BEA8-57AD5399FECB}|Bilet2\\Bilet2.csproj|solutionrelative:bilet2\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C9BF0E4-1DA2-4B92-BEA8-57AD5399FECB}|Bilet2\\Bilet2.csproj|c:\\users\\cff\\source\\repos\\bilet2\\bilet2\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1C9BF0E4-1DA2-4B92-BEA8-57AD5399FECB}|Bilet2\\Bilet2.csproj|solutionrelative:bilet2\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C9BF0E4-1DA2-4B92-BEA8-57AD5399FECB}|Bilet2\\Bilet2.csproj|c:\\users\\cff\\source\\repos\\bilet2\\bilet2\\dal\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C9BF0E4-1DA2-4B92-BEA8-57AD5399FECB}|Bilet2\\Bilet2.csproj|solutionrelative:bilet2\\dal\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C9BF0E4-1DA2-4B92-BEA8-57AD5399FECB}|Bilet2\\Bilet2.csproj|c:\\users\\cff\\source\\repos\\bilet2\\bilet2\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1C9BF0E4-1DA2-4B92-BEA8-57AD5399FECB}|Bilet2\\Bilet2.csproj|solutionrelative:bilet2\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C9BF0E4-1DA2-4B92-BEA8-57AD5399FECB}|Bilet2\\Bilet2.csproj|c:\\users\\cff\\source\\repos\\bilet2\\bilet2\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1C9BF0E4-1DA2-4B92-BEA8-57AD5399FECB}|Bilet2\\Bilet2.csproj|solutionrelative:bilet2\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C9BF0E4-1DA2-4B92-BEA8-57AD5399FECB}|Bilet2\\Bilet2.csproj|c:\\users\\cff\\source\\repos\\bilet2\\bilet2\\migrations\\20260604054330_createslide.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C9BF0E4-1DA2-4B92-BEA8-57AD5399FECB}|Bilet2\\Bilet2.csproj|solutionrelative:bilet2\\migrations\\20260604054330_createslide.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C9BF0E4-1DA2-4B92-BEA8-57AD5399FECB}|Bilet2\\Bilet2.csproj|c:\\users\\cff\\source\\repos\\bilet2\\bilet2\\migrations\\20260604055751_updateslidetable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C9BF0E4-1DA2-4B92-BEA8-57AD5399FECB}|Bilet2\\Bilet2.csproj|solutionrelative:bilet2\\migrations\\20260604055751_updateslidetable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "banner-bg.jpg - Bitmap [1600x950, 24 bit, JPG]",
+              "DocumentMoniker": "C:\\Users\\Cff\\source\\repos\\Bilet2\\Bilet2\\wwwroot\\assets\\images\\banner-bg.jpg",
+              "RelativeDocumentMoniker": "Bilet2\\wwwroot\\assets\\images\\banner-bg.jpg",
+              "ToolTip": "C:\\Users\\Cff\\source\\repos\\Bilet2\\Bilet2\\wwwroot\\assets\\images\\banner-bg.jpg - Bitmap [1600x950, 24 bit, JPG]",
+              "RelativeToolTip": "Bilet2\\wwwroot\\assets\\images\\banner-bg.jpg - Bitmap [1600x950, 24 bit, JPG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2026-06-04T07:51:58.527Z",
+              "EditorCaption": " - Bitmap [1600x950, 24 bit, JPG]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "c402bf7e-4b08-43e9-8113-94413a3b9018monarch-butterfly-grass.avif",
+              "DocumentMoniker": "C:\\Users\\Cff\\source\\repos\\Bilet2\\Bilet2\\wwwroot\\assets\\images\\c402bf7e-4b08-43e9-8113-94413a3b9018monarch-butterfly-grass.avif",
+              "RelativeDocumentMoniker": "Bilet2\\wwwroot\\assets\\images\\c402bf7e-4b08-43e9-8113-94413a3b9018monarch-butterfly-grass.avif",
+              "ToolTip": "C:\\Users\\Cff\\source\\repos\\Bilet2\\Bilet2\\wwwroot\\assets\\images\\c402bf7e-4b08-43e9-8113-94413a3b9018monarch-butterfly-grass.avif",
+              "RelativeToolTip": "Bilet2\\wwwroot\\assets\\images\\c402bf7e-4b08-43e9-8113-94413a3b9018monarch-butterfly-grass.avif",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-06-04T07:51:57.777Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "002ebfc4-543a-4e63-a097-c6d46b744386monarch-butterfly-grass.avif",
+              "DocumentMoniker": "C:\\Users\\Cff\\source\\repos\\Bilet2\\Bilet2\\wwwroot\\assets\\images\\002ebfc4-543a-4e63-a097-c6d46b744386monarch-butterfly-grass.avif",
+              "RelativeDocumentMoniker": "Bilet2\\wwwroot\\assets\\images\\002ebfc4-543a-4e63-a097-c6d46b744386monarch-butterfly-grass.avif",
+              "ToolTip": "C:\\Users\\Cff\\source\\repos\\Bilet2\\Bilet2\\wwwroot\\assets\\images\\002ebfc4-543a-4e63-a097-c6d46b744386monarch-butterfly-grass.avif",
+              "RelativeToolTip": "Bilet2\\wwwroot\\assets\\images\\002ebfc4-543a-4e63-a097-c6d46b744386monarch-butterfly-grass.avif",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-06-04T07:51:49.446Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Cff\\source\\repos\\Bilet2\\Bilet2\\Areas\\Admin\\Views\\Slide\\Create.cshtml",
+              "RelativeDocumentMoniker": "Bilet2\\Areas\\Admin\\Views\\Slide\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Cff\\source\\repos\\Bilet2\\Bilet2\\Areas\\Admin\\Views\\Slide\\Create.cshtml",
+              "RelativeToolTip": "Bilet2\\Areas\\Admin\\Views\\Slide\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-04T06:18:29.678Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Cff\\source\\repos\\Bilet2\\Bilet2\\Areas\\Admin\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Bilet2\\Areas\\Admin\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Cff\\source\\repos\\Bilet2\\Bilet2\\Areas\\Admin\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Bilet2\\Areas\\Admin\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAIoAAAAAAAAAAAAAAAEAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-04T06:06:16.497Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Cff\\source\\repos\\Bilet2\\Bilet2\\Areas\\Admin\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Bilet2\\Areas\\Admin\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Cff\\source\\repos\\Bilet2\\Bilet2\\Areas\\Admin\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Bilet2\\Areas\\Admin\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T06:05:59.276Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SlideController.cs",
+              "DocumentMoniker": "C:\\Users\\Cff\\source\\repos\\Bilet2\\Bilet2\\Areas\\Admin\\Controllers\\SlideController.cs",
+              "RelativeDocumentMoniker": "Bilet2\\Areas\\Admin\\Controllers\\SlideController.cs",
+              "ToolTip": "C:\\Users\\Cff\\source\\repos\\Bilet2\\Bilet2\\Areas\\Admin\\Controllers\\SlideController.cs",
+              "RelativeToolTip": "Bilet2\\Areas\\Admin\\Controllers\\SlideController.cs",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAtwJ4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T06:07:58.07Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FileValidator.cs",
+              "DocumentMoniker": "C:\\Users\\Cff\\source\\repos\\Bilet2\\Bilet2\\Utilities\\Extentions\\FileValidator.cs",
+              "RelativeDocumentMoniker": "Bilet2\\Utilities\\Extentions\\FileValidator.cs",
+              "ToolTip": "C:\\Users\\Cff\\source\\repos\\Bilet2\\Bilet2\\Utilities\\Extentions\\FileValidator.cs",
+              "RelativeToolTip": "Bilet2\\Utilities\\Extentions\\FileValidator.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAnwDEAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T06:20:38.464Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UpdateVM.cs",
+              "DocumentMoniker": "C:\\Users\\Cff\\source\\repos\\Bilet2\\Bilet2\\ViewModels\\UpdateVM.cs",
+              "RelativeDocumentMoniker": "Bilet2\\ViewModels\\UpdateVM.cs",
+              "ToolTip": "C:\\Users\\Cff\\source\\repos\\Bilet2\\Bilet2\\ViewModels\\UpdateVM.cs",
+              "RelativeToolTip": "Bilet2\\ViewModels\\UpdateVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T06:41:03.592Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "43cb3e9b-5449-46b2-bae6-fcb537a46d49monarch-butterfly-grass.avif",
+              "DocumentMoniker": "C:\\Users\\Cff\\source\\repos\\Bilet2\\Bilet2\\wwwroot\\assets\\images\\43cb3e9b-5449-46b2-bae6-fcb537a46d49monarch-butterfly-grass.avif",
+              "RelativeDocumentMoniker": "Bilet2\\wwwroot\\assets\\images\\43cb3e9b-5449-46b2-bae6-fcb537a46d49monarch-butterfly-grass.avif",
+              "ToolTip": "C:\\Users\\Cff\\source\\repos\\Bilet2\\Bilet2\\wwwroot\\assets\\images\\43cb3e9b-5449-46b2-bae6-fcb537a46d49monarch-butterfly-grass.avif",
+              "RelativeToolTip": "Bilet2\\wwwroot\\assets\\images\\43cb3e9b-5449-46b2-bae6-fcb537a46d49monarch-butterfly-grass.avif",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-06-04T07:51:59.387Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Cff\\source\\repos\\Bilet2\\Bilet2\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Bilet2\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Cff\\source\\repos\\Bilet2\\Bilet2\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Bilet2\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAAADcAAABnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-04T05:26:11.64Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Slide.cs",
+              "DocumentMoniker": "C:\\Users\\Cff\\source\\repos\\Bilet2\\Bilet2\\Models\\Slide.cs",
+              "RelativeDocumentMoniker": "Bilet2\\Models\\Slide.cs",
+              "ToolTip": "C:\\Users\\Cff\\source\\repos\\Bilet2\\Bilet2\\Models\\Slide.cs",
+              "RelativeToolTip": "Bilet2\\Models\\Slide.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T05:25:55.744Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\Cff\\source\\repos\\Bilet2\\Bilet2\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Bilet2\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\Cff\\source\\repos\\Bilet2\\Bilet2\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Bilet2\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-04T06:06:57.634Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Detail.cshtml",
+              "DocumentMoniker": "C:\\Users\\Cff\\source\\repos\\Bilet2\\Bilet2\\Areas\\Admin\\Views\\Slide\\Detail.cshtml",
+              "RelativeDocumentMoniker": "Bilet2\\Areas\\Admin\\Views\\Slide\\Detail.cshtml",
+              "ToolTip": "C:\\Users\\Cff\\source\\repos\\Bilet2\\Bilet2\\Areas\\Admin\\Views\\Slide\\Detail.cshtml",
+              "RelativeToolTip": "Bilet2\\Areas\\Admin\\Views\\Slide\\Detail.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-04T06:18:41.956Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Cff\\source\\repos\\Bilet2\\Bilet2\\Areas\\Admin\\Views\\Slide\\Index.cshtml",
+              "RelativeDocumentMoniker": "Bilet2\\Areas\\Admin\\Views\\Slide\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Cff\\source\\repos\\Bilet2\\Bilet2\\Areas\\Admin\\Views\\Slide\\Index.cshtml",
+              "RelativeToolTip": "Bilet2\\Areas\\Admin\\Views\\Slide\\Index.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACkAAABsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-04T06:17:55.032Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Update.cshtml",
+              "DocumentMoniker": "C:\\Users\\Cff\\source\\repos\\Bilet2\\Bilet2\\Areas\\Admin\\Views\\Slide\\Update.cshtml",
+              "RelativeDocumentMoniker": "Bilet2\\Areas\\Admin\\Views\\Slide\\Update.cshtml",
+              "ToolTip": "C:\\Users\\Cff\\source\\repos\\Bilet2\\Bilet2\\Areas\\Admin\\Views\\Slide\\Update.cshtml",
+              "RelativeToolTip": "Bilet2\\Areas\\Admin\\Views\\Slide\\Update.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-04T06:18:52.88Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "_AdminLayout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Cff\\source\\repos\\Bilet2\\Bilet2\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeDocumentMoniker": "Bilet2\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "ToolTip": "C:\\Users\\Cff\\source\\repos\\Bilet2\\Bilet2\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeToolTip": "Bilet2\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "ViewState": "AgIAACcBAAAAAAAAAAAgwDwBAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-04T06:06:35.913Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\Cff\\source\\repos\\Bilet2\\Bilet2\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Bilet2\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\Cff\\source\\repos\\Bilet2\\Bilet2\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Bilet2\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-04T06:06:48.824Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CreateVM.cs",
+              "DocumentMoniker": "C:\\Users\\Cff\\source\\repos\\Bilet2\\Bilet2\\ViewModels\\CreateVM.cs",
+              "RelativeDocumentMoniker": "Bilet2\\ViewModels\\CreateVM.cs",
+              "ToolTip": "C:\\Users\\Cff\\source\\repos\\Bilet2\\Bilet2\\ViewModels\\CreateVM.cs",
+              "RelativeToolTip": "Bilet2\\ViewModels\\CreateVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T06:40:41.213Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "FileSize.cs",
+              "DocumentMoniker": "C:\\Users\\Cff\\source\\repos\\Bilet2\\Bilet2\\Utilities\\Enums\\FileSize.cs",
+              "RelativeDocumentMoniker": "Bilet2\\Utilities\\Enums\\FileSize.cs",
+              "ToolTip": "C:\\Users\\Cff\\source\\repos\\Bilet2\\Bilet2\\Utilities\\Enums\\FileSize.cs",
+              "RelativeToolTip": "Bilet2\\Utilities\\Enums\\FileSize.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T06:20:26.796Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Base.cs",
+              "DocumentMoniker": "C:\\Users\\Cff\\source\\repos\\Bilet2\\Bilet2\\Models\\BaseEntity\\Base.cs",
+              "RelativeDocumentMoniker": "Bilet2\\Models\\BaseEntity\\Base.cs",
+              "ToolTip": "C:\\Users\\Cff\\source\\repos\\Bilet2\\Bilet2\\Models\\BaseEntity\\Base.cs",
+              "RelativeToolTip": "Bilet2\\Models\\BaseEntity\\Base.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T05:25:47.791Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Bilet2.csproj",
+              "DocumentMoniker": "C:\\Users\\Cff\\source\\repos\\Bilet2\\Bilet2\\Bilet2.csproj",
+              "RelativeDocumentMoniker": "Bilet2\\Bilet2.csproj",
+              "ToolTip": "C:\\Users\\Cff\\source\\repos\\Bilet2\\Bilet2\\Bilet2.csproj",
+              "RelativeToolTip": "Bilet2\\Bilet2.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-04T05:23:38.6Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ScaffoldingReadMe.txt",
+              "DocumentMoniker": "C:\\Users\\Cff\\source\\repos\\Bilet2\\Bilet2\\ScaffoldingReadMe.txt",
+              "RelativeDocumentMoniker": "Bilet2\\ScaffoldingReadMe.txt",
+              "ToolTip": "C:\\Users\\Cff\\source\\repos\\Bilet2\\Bilet2\\ScaffoldingReadMe.txt",
+              "RelativeToolTip": "Bilet2\\ScaffoldingReadMe.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-06-04T06:05:24.577Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\Cff\\source\\repos\\Bilet2\\Bilet2\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Bilet2\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\Cff\\source\\repos\\Bilet2\\Bilet2\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Bilet2\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-04T05:27:12.102Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Cff\\source\\repos\\Bilet2\\Bilet2\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Bilet2\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Cff\\source\\repos\\Bilet2\\Bilet2\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Bilet2\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T05:25:15.654Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Cff\\source\\repos\\Bilet2\\Bilet2\\Program.cs",
+              "RelativeDocumentMoniker": "Bilet2\\Program.cs",
+              "ToolTip": "C:\\Users\\Cff\\source\\repos\\Bilet2\\Bilet2\\Program.cs",
+              "RelativeToolTip": "Bilet2\\Program.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAA1wBcAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T05:19:20.984Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\Cff\\source\\repos\\Bilet2\\Bilet2\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Bilet2\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\Cff\\source\\repos\\Bilet2\\Bilet2\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Bilet2\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-04T05:26:50.311Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Cff\\source\\repos\\Bilet2\\Bilet2\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Bilet2\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Cff\\source\\repos\\Bilet2\\Bilet2\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Bilet2\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEAAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-04T05:26:34.58Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Cff\\source\\repos\\Bilet2\\Bilet2\\DAL\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Bilet2\\DAL\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Cff\\source\\repos\\Bilet2\\Bilet2\\DAL\\AppDbContext.cs",
+              "RelativeToolTip": "Bilet2\\DAL\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T05:25:26.993Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "20260604054330_CreateSlide.cs",
+              "DocumentMoniker": "C:\\Users\\Cff\\source\\repos\\Bilet2\\Bilet2\\Migrations\\20260604054330_CreateSlide.cs",
+              "RelativeDocumentMoniker": "Bilet2\\Migrations\\20260604054330_CreateSlide.cs",
+              "ToolTip": "C:\\Users\\Cff\\source\\repos\\Bilet2\\Bilet2\\Migrations\\20260604054330_CreateSlide.cs",
+              "RelativeToolTip": "Bilet2\\Migrations\\20260604054330_CreateSlide.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T05:43:30.782Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "20260604055751_UpdateSlideTable.cs",
+              "DocumentMoniker": "C:\\Users\\Cff\\source\\repos\\Bilet2\\Bilet2\\Migrations\\20260604055751_UpdateSlideTable.cs",
+              "RelativeDocumentMoniker": "Bilet2\\Migrations\\20260604055751_UpdateSlideTable.cs",
+              "ToolTip": "C:\\Users\\Cff\\source\\repos\\Bilet2\\Bilet2\\Migrations\\20260604055751_UpdateSlideTable.cs",
+              "RelativeToolTip": "Bilet2\\Migrations\\20260604055751_UpdateSlideTable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T05:57:51.272Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
